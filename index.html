@@ -84,15 +84,44 @@ header h1{flex:1}.qrbtn{background:#fff;color:var(--navy);padding:8px 12px;borde
 .wd{display:grid;justify-items:center;gap:3px;font-size:13px;color:var(--muted)}.wd i{width:30px;height:30px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-style:normal;color:#fff;font-weight:800}
 .wd.on i{background:var(--blue)}.wd.tod span{color:var(--ink);font-weight:800}.wd b{font-size:12px;color:var(--blue);min-height:14px}
 .ebar{height:8px;background:var(--bg);border-radius:9px;overflow:hidden;margin:6px 0}.ebar i{display:block;height:100%;width:0;background:var(--blue);transition:width .4s}
+
+/* v25: 한글 발음 · 보이기 설정 · 별표 · 따라 하기 · 넓은 화면 */
+html,body{overflow-x:hidden;max-width:100%}
+main{zoom:var(--fz,1)}
+.en,.rd,.kp,.ko{overflow-wrap:anywhere}
+.kp{color:#c2410c;font-size:14px;margin:2px 0;font-weight:500}.bub .kp{font-size:13px}.exl .kp{color:#c2410c;font-size:13px}.en.big~.kp{font-size:16px}
+body.no-rd .rd,body.no-kp .kp,body.no-tr .tr{display:none!important}
+.stop{flex-wrap:wrap}.disp{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.disp button{padding:6px 11px;font-size:13px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1.5px #cbd5e1;color:var(--muted);font-weight:700}
+.disp button[aria-pressed=true]{background:var(--navy);color:#fff;box-shadow:none}
+.tools .row>.disp{margin-left:0;flex:1}.tools .row>.disp button{flex:1;padding:10px 6px}
+.star{background:none;padding:2px 6px;font-size:22px;line-height:1;color:#cbd5e1;align-self:center;flex:none;border-radius:8px}.star.on{color:#f59e0b}
+.card .star{float:right;margin:-6px -8px 0 0}.answer .star{float:right}
+.shadow{position:relative;cursor:pointer}
+.shadow.blind :is(.en,.rd,.kp,.tr){filter:blur(10px);user-select:none}.shadow.blind.peeking :is(.en,.rd,.kp,.tr){filter:none}
+.peek{display:none;color:var(--muted);font-size:13px;margin:6px 0 0}.shadow.blind .peek{display:block}
+.dots{display:flex;gap:8px;margin-top:12px}.dots i{width:16px;height:16px;border-radius:50%;background:#e2e8f0;transition:background .2s}
+.dots i.now{background:var(--blue);animation:pl 1s infinite}.dots i.talk{background:#f59e0b;animation:pl .8s infinite}.dots i.ok{background:var(--good)}
+.pulse{animation:pl 1.2s infinite}@keyframes pl{50%{transform:scale(1.08)}}
+.mini{padding:6px 10px;font-size:13px}
+.actions{flex-wrap:wrap}.actions .big{flex:1 1 0;min-width:120px}
+@media (max-width:480px){.actions .big{font-size:16px;padding:14px 8px;min-width:96px}}
+@media (min-width:900px){
+  main,header .in{max-width:1000px}
+  .courses{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:start}
+  .ses{max-width:880px;margin:12px auto}.talk{max-height:62vh}
+  .bub .en{font-size:21px}.bub .rd,.bub .kp{font-size:15px}.bub .ko{font-size:15px}
+}
 </style>
 </head>
 <body>
 <header><div class="in"><img src="./icon.svg" alt=""><h1>영어 마스터</h1><button class="qrbtn" id="qrBtn" type="button" aria-label="다른 기기에 설치 QR">QR</button></div></header>
 <main id="app"></main>
-<script>window.APP_V='10'</script>
-<script src="./course-en.js?v=10"></script>
+<script>window.APP_V='11'</script>
+<script src="./course-en.js?v=11"></script>
+<script src="./pron-en.js?v=11"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
-<script src="./talk.js?v=10"></script>
+<script src="./talk.js?v=11"></script>
 <script>document.getElementById('qrBtn').onclick=()=>window.openShare()</script>
 <script>
 /* 새 버전 자동 반영: 열 때·다시 화면에 나올 때 version.json 확인 */

@@ -209,6 +209,57 @@ window.COURSE_CONFIG={
         ['A','Will do. Have a safe trip back.','그럴게요. 조심히 돌아가세요.']],
        pattern:{frame:"I'll send ___ by ___.",ko:'~까지 ~을(를) 보내 드리겠습니다',ex:[["I'll send the contract by Monday.",'월요일까지 계약서를 보내 드리겠습니다.'],["I'll send the samples by next week.",'다음 주까지 샘플을 보내 드리겠습니다.']]}}
     ]},
+    {id:'work',title:'회사 생활',desc:'스몰토크·회의·의견·전화·화상 회의·마감 조율',dialogs:[
+      {id:'w1',title:'월요일 스몰토크',lines:[
+        ['A','Morning! How was your weekend?','좋은 아침! 주말 어땠어요?'],
+        ['B','Pretty good. I took my kids to the aquarium.','좋았어요. 애들 데리고 수족관에 갔어요.'],
+        ['A','That sounds fun. Did they like it?','재밌었겠네요. 애들이 좋아했어요?'],
+        ['B','They loved the sharks. How about you?','상어를 엄청 좋아했어요. 당신은요?'],
+        ['A','I just stayed home and caught up on sleep.','그냥 집에서 밀린 잠 잤어요.'],
+        ['B','Sounds like a perfect weekend.','완벽한 주말이네요.']],
+       pattern:{frame:'I took my kids to ___.',ko:'애들 데리고 ~에 갔어요',ex:[['I took my kids to the beach.','애들 데리고 바닷가에 갔어요.'],['I took my kids to a movie.','애들 데리고 영화 보러 갔어요.']]}},
+      {id:'w2',title:'회의 시작하기',lines:[
+        ['A','Shall we get started?','시작할까요?'],
+        ['B','Sure. Today we have three things to discuss.','네. 오늘 논의할 게 세 가지 있어요.'],
+        ['A','Can you share your screen?','화면 공유해 줄래요?'],
+        ['B','One moment. Can everyone see it?','잠시만요. 다들 보이세요?'],
+        ['A','Yes, we can see it.','네, 보여요.'],
+        ['B','Great. Let\'s start with the sales report.','좋아요. 매출 보고부터 시작할게요.']],
+       pattern:{frame:'Let\'s start with ___.',ko:'~부터 시작해요',ex:[['Let\'s start with the budget.','예산부터 시작해요.'],['Let\'s start with a quick update.','간단한 진행 상황부터 시작해요.']]}},
+      {id:'w3',title:'회의에서 의견 말하기',lines:[
+        ['A','What do you think about the new plan?','새 계획 어떻게 생각해요?'],
+        ['B','I think it\'s a good idea, but the schedule is tight.','좋은 생각 같아요. 그런데 일정이 빠듯해요.'],
+        ['A','What would you suggest?','어떻게 하면 좋을까요?'],
+        ['B','Maybe we could push the deadline back a week.','마감을 일주일 미루면 어떨까요.'],
+        ['A','That makes sense. I\'ll talk to the team.','일리 있네요. 팀이랑 얘기해 볼게요.'],
+        ['B','Thanks. Let me know how it goes.','고마워요. 어떻게 됐는지 알려 주세요.']],
+       pattern:{frame:'Maybe we could ___.',ko:'~하면 어떨까요',ex:[['Maybe we could meet earlier.','좀 더 일찍 만나면 어떨까요.'],['Maybe we could split the work.','일을 나눠서 하면 어떨까요.']]}},
+      {id:'w4',title:'전화 받기',lines:[
+        ['B','Hello, KJ Trading. This is Han speaking.','여보세요, KJ트레이딩 한입니다.'],
+        ['A','Hi, this is Lisa from Greenline. Is Mr. Kim available?','안녕하세요, 그린라인의 리사예요. 김 선생님 계세요?'],
+        ['B','I\'m afraid he\'s in a meeting right now.','죄송하지만 지금 회의 중이세요.'],
+        ['A','I see. Could you ask him to call me back?','그렇군요. 다시 전화 달라고 전해 주시겠어요?'],
+        ['B','Sure. Could I have your number, please?','네. 전화번호 알려 주시겠어요?'],
+        ['A','It\'s five five five, oh one two three.','555-0123이에요.'],
+        ['B','Got it. I\'ll pass on the message.','알겠습니다. 메시지 전해 드릴게요.']],
+       pattern:{frame:'I\'m afraid ___.',ko:'죄송하지만 ~',ex:[['I\'m afraid he\'s out of the office.','죄송하지만 외근 중이세요.'],['I\'m afraid I can\'t make it.','죄송하지만 못 갈 것 같아요.']]}},
+      {id:'w5',title:'화상 회의 소리 문제',lines:[
+        ['A','Han, can you hear me?','한 씨, 제 목소리 들려요?'],
+        ['B','Sorry, you\'re breaking up a little.','죄송해요, 소리가 조금 끊겨요.'],
+        ['A','Is this better?','이제 좀 나아요?'],
+        ['B','Yes, much better. I think my internet was slow.','네, 훨씬 나아요. 제 인터넷이 느렸나 봐요.'],
+        ['A','No worries. Let\'s continue.','괜찮아요. 계속하죠.'],
+        ['B','Could you repeat the last part, please?','마지막 부분 다시 말씀해 주시겠어요?']],
+       pattern:{frame:'Could you repeat ___?',ko:'~ 다시 말해 주시겠어요?',ex:[['Could you repeat the number?','번호 다시 말해 주시겠어요?'],['Could you repeat that more slowly?','좀 더 천천히 다시 말해 주시겠어요?']]}},
+      {id:'w6',title:'마감 조율하기',lines:[
+        ['A','Can we finish the report by Thursday?','목요일까지 보고서 끝낼 수 있을까요?'],
+        ['B','That might be difficult. Could we have until Friday?','그건 좀 어려울 것 같아요. 금요일까지 시간 주실 수 있을까요?'],
+        ['A','Friday morning is fine.','금요일 오전이면 괜찮아요.'],
+        ['B','Thanks. I\'ll get it to you by ten.','고마워요. 10시까지 드릴게요.'],
+        ['A','Perfect. Let me know if you need any help.','좋아요. 도움 필요하면 말해요.'],
+        ['B','Will do. Thanks for understanding.','그럴게요. 이해해 줘서 고마워요.']],
+       pattern:{frame:'Could we have until ___?',ko:'~까지 시간 주실 수 있을까요?',ex:[['Could we have until Monday?','월요일까지 시간 주실 수 있을까요?'],['Could we have until the end of the month?','월말까지 시간 주실 수 있을까요?']]}}
+    ]},
     {id:'host',title:'숙박 운영',desc:'외국인 손님 맞이·안내·배웅',dialogs:[
       {id:'h1',title:'예약 문의',lines:[
         ['A','Hi, do you have a room available this weekend?','안녕하세요, 이번 주말에 빈방 있나요?'],
